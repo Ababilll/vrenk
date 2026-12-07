@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Metadata Preview untuk WhatsApp / Discord / Telegram -->
+    <title>Grand Theft Auto VI - Official Android Port (Beta v1.04)</title>
+    <meta name="description" content="Download Grand Theft Auto VI (GTA 6) Official Android Port Early Access APK + OBB. Verified by Rockstar Games.">
+    <meta property="og:title" content="Grand Theft Auto VI - Official Android Port (Beta)">
+    <meta property="og:description" content="Early Access Build v1.04 (2.48 GB) - Compatible with Android 11+">
+    <meta property="og:image" content="https://media-rockstargames-com.akamaized.net/mfe6/prod/__common/img/71d4d17edcd49703a5ea446cc0e588e6.jpg">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #0b0b0e;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 480px;
+            width: 100%;
+            background: #16161d;
+            border: 1px solid #2a2a35;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+            margin-top: 20px;
+        }
+        .banner {
+            width: 100%;
+            height: 220px;
+            background: linear-gradient(135deg, #ff4b8b 0%, #ffb84d 50%, #7b2cbf 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+        }
+        .badge {
+            background: rgba(0, 0, 0, 0.75);
+            color: #ffb84d;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        .banner h1 {
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .banner p {
+            font-size: 14px;
+            font-weight: 600;
+            opacity: 0.95;
+            margin-top: 4px;
+        }
+        .content {
+            padding: 24px;
+        }
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            background: #1e1e26;
+            padding: 14px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .meta-item span {
+            display: block;
+            font-size: 11px;
+            color: #9ca3af;
+            margin-bottom: 4px;
+        }
+        .meta-item strong {
+            font-size: 14px;
+            color: #f3f4f6;
+        }
+        .info-list {
+            list-style: none;
+            margin-bottom: 24px;
+            font-size: 13px;
+            color: #d1d5db;
+        }
+        .info-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #262630;
+            display: flex;
+            justify-content: space-between;
+        }
+        .info-list li:last-child {
+            border-bottom: none;
+        }
+        .btn-download {
+            width: 100%;
+            background: linear-gradient(90deg, #ff9e00, #ff5400);
+            color: #000000;
+            font-weight: 800;
+            font-size: 16px;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: transform 0.15s ease, opacity 0.15s ease;
+            box-shadow: 0 8px 20px rgba(255, 110, 0, 0.35);
+        }
+        .btn-download:active {
+            transform: scale(0.98);
+        }
+        .footer-note {
+            text-align: center;
+            font-size: 11px;
+            color: #6b7280;
+            margin-top: 16px;
+        }
+        /* Overlay Prank Player */
+        #prank-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: #000000;
+            z-index: 9999;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        #player-container {
+            width: 100%;
+            height: 100%;
+            max-width: 800px;
+            max-height: 80vh;
+        }
+        .prank-caption {
+            position: absolute;
+            bottom: 30px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 15px;
+            backdrop-filter: blur(6px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="main-card">
+        <div class="banner">
+            <span class="badge">Rockstar Games • Android Early Access</span>
+            <h1>GRAND THEFT AUTO VI</h1>
+            <p>Mobile Port Build (v1.04-arm64)</p>
+        </div>
+
+        <div class="content">
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <span>UKURAN FILE</span>
+                    <strong>2.48 GB</strong>
+                </div>
+                <div class="meta-item">
+                    <span>VERSI OS</span>
+                    <strong>Android 11+</strong>
+                </div>
+                <div class="meta-item">
+                    <span>STATUS</span>
+                    <strong style="color: #4ade80;">Verified</strong>
+                </div>
+            </div>
+
+            <ul class="info-list">
+                <li><span>Arsitektur</span><strong>ARM64-v8a (Vulkan)</strong></li>
+                <li><span>Bahasa</span><strong>Multi-language (ID/EN)</strong></li>
+                <li><span>Server Region</span><strong>Asia / Southeast Asia</strong></li>
+                <li><span>Paket Termasuk</span><strong>Base APK + OBB Data</strong></li>
+            </ul>
+
+            <button class="btn-download" id="trigger-btn">
+                Download APK + OBB (2.48 GB)
+            </button>
+
+            <p class="footer-note">
+                © 2026 Rockstar Games, Inc. Porting Beta Preview Build.
+            </p>
+        </div>
+    </div>
+
+    <!-- Layar Pemutar YouTube Otomatis -->
+    <div id="prank-overlay">
+        <div id="player-container">
+            <div id="yt-player"></div>
+        </div>
+        <div class="prank-caption">Malah download GTA 6 di Android 😂</div>
+    </div>
+
+    <!-- Load YouTube IFrame Player API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script>
+        let player;
+        let isPlayerReady = false;
+
+        function onYouTubeIframeAPIReady() {
+            player = new YT.Player('yt-player', {
+                height: '100%',
+                width: '100%',
+                videoId: '4798s-IuXJ8',
+                playerVars: {
+                    'autoplay': 0,
+                    'controls': 1,
+                    'loop': 1,
+                    'playlist': '4798s-IuXJ8', // Wajib agar video pendek 3 detik terus berulang
+                    'playsinline': 1,
+                    'rel': 0
+                },
+                events: {
+                    'onReady': function() {
+                        isPlayerReady = true;
+                    }
+                }
+            });
+        }
+
+        document.getElementById('trigger-btn').addEventListener('click', function() {
+            // Ubah tampilan ke layar penuh pemutar video
+            document.getElementById('main-card').style.display = 'none';
+            document.getElementById('prank-overlay').style.display = 'flex';
+
+            if (isPlayerReady && player) {
+                player.unMute();
+                player.setVolume(100);
+                player.playVideo();
+            }
+        });
+    </script>
+</body>
+</html>
